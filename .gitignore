@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+build/
+dist/
+*.egg-info/
+*.so
+*.cubin
+*.o
+*.a
+*.ptx
+*.fatbin
+.pytest_cache/

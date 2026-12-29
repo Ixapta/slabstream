@@ -1,0 +1,23 @@
+[project]
+name = "slabstream"
+version = "0.1.0"
+description = "Lossless-compressed and packed-4bit static-slab async block-streaming and predictive Wan 2.2 prefetcher for 22B-32B Diffusion Transformers on consumer sm_86/sm_89/sm_120 GPUs"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta Systems" }]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/slabstream"
+Repository = "https://github.com/Ixapta/slabstream"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
